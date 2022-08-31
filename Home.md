@@ -1,7 +1,7 @@
 # **Wiki do Projeto MedDelivey, bem-vindo!**
 
 ***
-O MedDelivery é um trabalho de conclusão do 5º período do curso superior de Análise e Desenvolvimento de Sistemas(ADS) do IFRN, visando principalmente a prática e aprendizado sobre Sistemas distribuídos.
+O MedDelivery é um trabalho de conclusão (Projeto integrador II) do 5º período do curso superior de Análise e Desenvolvimento de Sistemas(ADS) do IFRN, visando principalmente a prática e aprendizado sobre Sistemas distribuídos.
 
 **## O que é o MedDelivery?**
  
